@@ -12,6 +12,7 @@ class Calculator:
         self.history.append(result)
         return result
 
+<<<<<<< Updated upstream
     def divide(self, a, b):
         return a / b
 
@@ -19,3 +20,9 @@ class Calculator:
         if self.history:
             return self.history[-1]
         return None
+=======
+    def previous_result(self):
+        if self.history:
+            return self.history[-1]
+        return None
+>>>>>>> Stashed changes
