@@ -16,3 +16,10 @@ class Calculator:
         if self.history:
             return self.history[-1]
         return None
+    
+    def raiz(self, a):
+        if a < 0:
+            raise ValueError("Cannot compute square root of negative number")
+        result = a ** 0.5
+        self.history.append(result)
+        return result
