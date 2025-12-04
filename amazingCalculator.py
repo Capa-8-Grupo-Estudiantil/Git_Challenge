@@ -26,7 +26,7 @@ class Calculator:
 
     def raiz(self, a):
         if a < 0:
-            raise ValueError("Cannot compute square root of negative number")
+            raise ValueError("No se puede calcular la raíz cuadrada de un número negativo.")
         result = a ** 0.5
         self.history.append(result)
         return result
